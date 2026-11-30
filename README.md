@@ -355,3 +355,4 @@ Distributed under the **MIT License**. See the `LICENSE` file for more details.
 ## 👤 Author & Contact
 *   **Developer**: [karthikk20234119-cmd](https://github.com/karthikk20234119-cmd)
 *   **GitHub Link**: [https://github.com/karthikk20234119-cmd](https://github.com/karthikk20234119-cmd)
+# LabLink-Inventory
